@@ -1,4 +1,4 @@
-## Anticancer therapy-associated gut microbiota alterations
+# Anticancer therapy-associated gut microbiota alterations
 
 This repository contains analysis code for the manuscript:
 
@@ -14,7 +14,7 @@ The analysis includes diversity analyses, ordination, paired PERMANOVA, clusteri
 
 Kurihara K, Sakai SA, Sawada K, Iida N, Horasawa S, Fujisawa T, Nakamura Y, Kageyama S-I, Bando H, Yoshino T, Tsuchihara K, Yamashita R.
 Catalog of gut microbiota alterations associated with anticancer therapies across multiple cancer types.
-bioRxiv. 2026. doi: 10.64898/2026.05.08.723707
+*bioRxiv*. 2026. doi: 10.64898/2026.05.08.723707
 
 ## Data availability
 
