@@ -72,9 +72,8 @@ plot_df <- top_df %>%
 
 plot_df$taxon_f <- factor(plot_df$taxon_f, levels = unique(plot_df$taxon_f))
 
-# -------------------------
+
 # bar plot
-# -------------------------
 p_bar <- ggplot(plot_df, aes(x = coef_ancova_delta, y = taxon_f)) +
   geom_col(aes(fill = coef_ancova_delta), width = 0.7) +
   geom_text(
